@@ -3,6 +3,7 @@ import Hero from "@/components/landing/Hero";
 import Features from "@/components/landing/Features";
 import Vision from "@/components/landing/Vision";
 import Waitlist from "@/components/landing/Waitlist";
+import FounderStory from "@/components/landing/FounderStory";
 
 export default function HomePage() {
   return (
@@ -12,6 +13,7 @@ export default function HomePage() {
       <Features />
       <Vision />
       <Waitlist />
+      <FounderStory />
     </main>
   );
 }
