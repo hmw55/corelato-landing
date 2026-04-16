@@ -1,10 +1,11 @@
+import Hero from "@/components/landing/Hero";
+import Navbar from "@/components/landing/Navbar";
+
 export default function HomePage() {
   return (
-    <main>
-      <section>
-        <h1>Corelato</h1>
-        <p>The modern workspace for learning.</p>
-      </section>
+    <main className="min-h-screen bg-[#0b1020] text-white">
+      <Navbar />
+      <Hero />
     </main>
   );
 }
